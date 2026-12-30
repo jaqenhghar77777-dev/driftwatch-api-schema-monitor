@@ -1,0 +1,8 @@
+{
+  "endpoints": [
+    {
+      "mode": "snapshot",
+      "url": "https://jsonplaceholder.typicode.com/users/1"
+    }
+  ]
+}

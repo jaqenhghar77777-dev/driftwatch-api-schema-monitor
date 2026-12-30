@@ -1,0 +1,14 @@
+{
+  "endpoints": [
+    {
+      "mode": "check",
+      "url": "https://jsonplaceholder.typicode.com/users/1",
+      "previous_snapshot": {
+        "driftwatch_snapshot": 1,
+        "schema": {
+          "...": "replace with your stored snapshot"
+        }
+      }
+    }
+  ]
+}

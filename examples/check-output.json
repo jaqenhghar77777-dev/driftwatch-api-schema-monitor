@@ -1,0 +1,16 @@
+{
+  "changed": true,
+  "summary": {
+    "breaking": 1,
+    "warning": 0,
+    "info": 0
+  },
+  "changes": [
+    {
+      "severity": "breaking",
+      "path": "$.email",
+      "change": "field_removed"
+    }
+  ],
+  "schema_hash": "..."
+}
